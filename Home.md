@@ -60,7 +60,7 @@ method : move, isOut
 GameObjectを継承  
 プレイヤが操作するバー  
 field : color
-method : move, ismove
+method : move, isMove
 
 + Block  
 GameObjectを継承  
@@ -71,4 +71,4 @@ method :
 ## キャラクター
 + Character
 field : image, criticalGauge, x, y
-method : draw, gaugeup, critical
+method : draw, gaugeUp, critical
