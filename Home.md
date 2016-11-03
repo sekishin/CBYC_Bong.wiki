@@ -70,5 +70,5 @@ method :
 
 ## キャラクター
 + Character
-field : image, criticakGage, x, y
-method : draw, gageup, critical
+field : image, criticalGauge, x, y
+method : draw, gaugeup, critical
