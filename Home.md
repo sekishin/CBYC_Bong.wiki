@@ -50,19 +50,22 @@ field : x, y, (type),
 method : draw, calcDistance(double), (getType)
 
 + Puck  
+担当 : 柴原  
 GameObjectを継承  
 ボール
 field : dx, dy
 static field : color
-method : move, isOut
+method : move, refrect
 
 + Racket  
+担当 : 関  
 GameObjectを継承  
 プレイヤが操作するバー  
 field : color
 method : move, isMove
 
-+ Block 平松担当  
++ Block 
+担当 : 平松  
 GameObjectを継承  
 盤面に配置する障害物
 static field : size, color
@@ -72,4 +75,4 @@ method :
 + Character
 field : image, criticalGauge, x, y
 method : draw, gaugeUp, critical  
-伸也さんはホモ、はっきりわかんだね
+
