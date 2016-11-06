@@ -62,7 +62,7 @@ GameObjectを継承
 field : color
 method : move, isMove
 
-+ Block  
++ Block  平松担当
 GameObjectを継承  
 盤面に配置する障害物
 static field : size, color
@@ -72,4 +72,4 @@ method :
 + Character
 field : image, criticalGauge, x, y
 method : draw, gaugeUp, critical
-
+伸也さんはホモ、はっきりわかんだね
