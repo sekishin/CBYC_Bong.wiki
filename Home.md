@@ -73,4 +73,3 @@ method :
 field : image, criticalGauge, x, y
 method : draw, gaugeUp, critical
 
-伸也さんはホモ、はっきりわかんだね
