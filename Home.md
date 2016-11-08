@@ -28,8 +28,9 @@ ______________________________________________
 ## ゲーム処理
 + CBYC_Bong  
 メインのクラス  
-JApllet継承
-field: GameScreen
+JApllet継承,Runnable実装
+field: 各オブジェクト
+
 
 
 
@@ -39,12 +40,14 @@ field: GameScreen
 field : x, y, (type),
 method : draw, calcDistance(double), (getType)
 
-+ Field
-GameObject継承  
-field : wall上下左右
++ Field  
+担当 : 平松  
+GameObject継承    
+色を設定して表示
 
-+ Wall
-GameObject継承
++ Wall  
+担当 : 関  
+GameObject継承  
 ゲームフィールドの壁
 
 + Puck  
