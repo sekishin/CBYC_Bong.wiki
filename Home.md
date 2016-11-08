@@ -40,8 +40,12 @@ field : x, y, (type),
 method : draw, calcDistance(double), (getType)
 
 + Field
+GameObject継承  
+field : wall上下左右
 
 + Wall
+GameObject継承
+ゲームフィールドの壁
 
 + Puck  
 担当 : 柴原  
