@@ -32,22 +32,16 @@ JApllet継承
 field: GameScreen
 
 
-## 画面設計
-
-+ GameScreen
-JPanel継承   
-Runnable実装
-KeyListener実装
-ゲーム画面を表示する
-field : puck, Racket, Block(ArrayList)
-static field        : size(Width, Height)
-method : run, gameStart, draw, isHit
 
 ## ゲーム内表示オブジェクト
 + GameObject  
 抽象クラス
 field : x, y, (type),
 method : draw, calcDistance(double), (getType)
+
++ Field
+
++ Wall
 
 + Puck  
 担当 : 柴原  
