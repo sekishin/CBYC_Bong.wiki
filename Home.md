@@ -29,7 +29,7 @@ ______________________________________________
 + CBYC_Bong  
 担当 : 関
 メインのクラス  
-JApllet継承,Runnable実装
+JApplet継承,Runnable, KeyListenner実装
 field: 各オブジェクト
 
 
@@ -74,7 +74,11 @@ static field : size, color
 method :
 
 ## キャラクター
-+ Character
++ Character  
+担当 : 柴原
 field : image, criticalGauge, x, y
 method : draw, gaugeUp, critical  
-伸也さんはホモ、はっきりわかんだね♂
+
+## BGM
++ GameBGM  
+担当 : 平松
