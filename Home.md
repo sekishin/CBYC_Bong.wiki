@@ -79,6 +79,6 @@ method :
 field : image, criticalGauge, x, y
 method : draw, gaugeUp, critical  
 
-## BGM
-+ GameBGM  
+## サウンド
++ GameSound 
 担当 : 平松
