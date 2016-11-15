@@ -86,4 +86,4 @@ method : draw, gaugeUp, critical
 
 ## サウンド
 + GameSound 
-担当 : 平松
+担当 : 関
